@@ -1,0 +1,6 @@
+[
+    {"id": "pkt001", "payload": "CONNECT client123"},
+    {"id": "pkt002", "payload": "0x03 0x00 0x10"},
+    {"id": "pkt003", "payload": "Who-Is device42"},
+    {"id": "pkt004", "payload": "PING 192.168.1.1"}
+]
